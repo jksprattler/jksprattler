@@ -12,8 +12,8 @@ I write technical deep dives, hands-on implementation guides, CLI helper scripts
 
 | Project | What it does | Links |
 | :--- | :--- | :--- |
-| **ConsoleTrack** | Catches out-of-band AWS changes, links them to EKS incidents, and triages with a read-only AI agent over two MCP servers. One evaluated auto-fix behind a validator, dry run, and rollback | [Demo](https://consoletrack-demo.jennasrunbooks.com) · [Video](https://youtu.be/dhfp_0nMhyo) · [Repo](https://github.com/jennasrunbooks/consoletrack) |
-| **FaultTrack** | Classifies microservice faults (CPU, memory, disk, socket, delay, loss) from metrics, with leakage-safe grouped evaluation and cross-system generalization result | [Repo](https://github.com/jennasrunbooks/faulttrack) |
+| **ConsoleTrack** | Catches out-of-band AWS changes, links them to EKS incidents, and triages with a read-only AI agent over two MCP servers. One evaluated auto-fix behind a validator, dry run, and rollback | [Demo](https://consoletrack-demo.jennasrunbooks.com) · [Video](https://youtu.be/dhfp_0nMhyo) · [Article](https://blog.jennasrunbooks.com/defending-an-mcp-server-against-prompt-injection-through-cloudtrail) · [Repo](https://github.com/jennasrunbooks/consoletrack) |
+| **FaultTrack** | Classifies microservice faults (CPU, memory, disk, socket, delay, loss) from metrics, with leakage-safe grouped evaluation and a cross-system generalization check | [Live API](https://faulttrack.jennasrunbooks.com/docs) · [Article](https://blog.jennasrunbooks.com/evaluation-isn-t-one-number-lessons-from-a-microservice-fault-classifier) · [Repo](https://github.com/jennasrunbooks/faulttrack) |
 | **PathTrack** *(in progress)* | Predicts a speed test's final throughput from its first second, on an AWS ML pipeline (SageMaker, EKS) | Coming January 2027 |
 
 **Earlier work**
@@ -28,10 +28,10 @@ I write technical deep dives, hands-on implementation guides, CLI helper scripts
 
 ## ✍️ Recent Writing
 
+- [Evaluation Isn't One Number: Lessons from a Microservice Fault Classifier](https://blog.jennasrunbooks.com/evaluation-isn-t-one-number-lessons-from-a-microservice-fault-classifier)
 - [Defending an MCP Server Against Prompt Injection Through CloudTrail](https://blog.jennasrunbooks.com/defending-an-mcp-server-against-prompt-injection-through-cloudtrail)
 - [A Zero-Cost Demo for a Cloud App](https://blog.jennasrunbooks.com/a-zero-cost-demo-for-a-cloud-app)
-- [Secure Git Automation for Claude Code with Dev Containers and Fine-Grained PATs](https://blog.jennasrunbooks.com/secure-git-automation-for-claude-code-with-dev-containers-and-fine-grained-pats)
-
+  
 ---
 
 ## 📌 Writing & Focus Areas
