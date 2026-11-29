@@ -36,12 +36,13 @@ I write technical deep dives, hands-on implementation guides, CLI helper scripts
 
 ## 📌 Writing & Focus Areas
 
+
 | Topic | Focus Areas |
 | :--- | :--- |
-| **1. AI Infra & Platform** | Model runtimes (vLLM, MLX, WASM), GPU scheduling, model serving, Kubernetes, kernel tuning |
-| **2. MLOps & Reliability** | Terraform IaC, FinOps, security (including AI agents and MCP), automation, model evaluation and monitoring |
-| **3. Cloud Architectures** | Multi-cloud blueprints (AWS, Azure, GCP, OCI) & system design |
-| **4. DevEx (Developer Experience)** | CLI utilities, agentic workflows (Claude Code, guardrail hooks, reviewer agents) |
+| **1. AI Infra & Platform** | Compute and runtimes, Kubernetes, GPU scheduling, model serving and inference |
+| **2. MLOps & Reliability** | Terraform IaC, CI/CD, observability, FinOps, security (incl. AI agents and MCP), model evaluation |
+| **3. Cloud Architectures** | Multi-cloud system design and service mappings (AWS, Azure, GCP), cross-cloud data and ML pipelines, managed vs self-hosted AI |
+| **4. DevEx** | CLI tools and scripts, local environments, agentic workflows (Claude Code, guardrail hooks, MCP) |
 
 ---
 
