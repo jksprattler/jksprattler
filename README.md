@@ -28,9 +28,9 @@ I write technical deep dives, hands-on implementation guides, CLI helper scripts
 
 ## ✍️ Recent Writing
 
+- [MCP tool errors vs protocol errors and what my agent actually sees](https://blog.jennasrunbooks.com/mcp-tool-errors-vs-protocol-errors-and-what-my-agent-actually-sees)
 - [Evaluation Isn't One Number: Lessons from a Microservice Fault Classifier](https://blog.jennasrunbooks.com/evaluation-isn-t-one-number-lessons-from-a-microservice-fault-classifier)
 - [Defending an MCP Server Against Prompt Injection Through CloudTrail](https://blog.jennasrunbooks.com/defending-an-mcp-server-against-prompt-injection-through-cloudtrail)
-- [A Zero-Cost Demo for a Cloud App](https://blog.jennasrunbooks.com/a-zero-cost-demo-for-a-cloud-app)
   
 ---
 
