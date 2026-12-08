@@ -1,6 +1,6 @@
 ## 🛠️ About Me
 
-Hi there 👋 I'm a Cloud Engineer & SRE with 10+ years in infrastructure, reliability, and networking, including lead and staff roles. I'm moving into **AI/ML platform engineering**: making models and agents run reliably, securely, and cost-effectively in production.
+Hi there 👋 I'm a Cloud Engineer & SRE with 10+ years across network engineering, cloud infrastructure, and reliability, including lead and staff roles. I'm extending that work into AI/ML platforms and infrastructure: making models and agents run reliably, securely, and cost-effectively in production.
 
 I write technical deep dives, hands-on implementation guides, CLI helper scripts, and architecture diagrams covering cloud, Kubernetes, MLOps, and AI runtimes.
 
