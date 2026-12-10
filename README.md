@@ -48,12 +48,13 @@ I write technical deep dives, hands-on implementation guides, CLI helper scripts
 
 ## 📜 Certifications & Recognition
 
-![CKA](https://img.shields.io/badge/CKA-Certified_Kubernetes_Administrator-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Terraform Associate](https://img.shields.io/badge/Terraform_Associate-003-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+[![CKA](https://img.shields.io/badge/CKA-Certified_Kubernetes_Administrator-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/b088a213-3e73-4720-bc09-2bc5744ed413/public_url)
+[![MCPA](https://img.shields.io/badge/MCPA-Model_Context_Protocol_Associate-8B8FFF?style=for-the-badge&labelColor=000000&logo=modelcontextprotocol&logoColor=white)](https://www.credly.com/badges/de7fd1ec-6eb2-49be-9a73-10805e224574/public_url)
+[![Terraform Associate](https://img.shields.io/badge/Terraform_Associate-003-844FBA?style=for-the-badge&logo=terraform&logoColor=white)](https://www.credly.com/badges/50f661cc-e6d7-41ab-b249-90a45578b040/public_url)
 
-- ✅ DataTalks.Club AI Dev Tools Zoomcamp (2026)
-- 🔄 In progress: DataTalks.Club ML Zoomcamp (fall 2026 cohort)
-- 🔄 In progress: MCP Certified Associate (MCPA), AWS Certified Machine Learning Engineer – Associate
+- ✅ [DataTalks.Club AI Dev Tools Zoomcamp (2026)](https://certificate.datatalks.club/ai-dev-tools/2026/0c3c3b02081c81271e90025a09b7cdcfa09e3a3a.pdf)
+- 🔄 DataTalks.Club ML Zoomcamp (fall 2026 cohort)
+- 🔄 In progress: AWS Certified Machine Learning Engineer – Associate
 - 📰 Featured twice in weekly.tf:
   - [Issue #112](https://www.weekly.tf/p/issue-112-localstack-styra-hands-on-workshop-what-is-terraform-silence-refreshing-state-demystify-te): [Silence Refreshing State: Highlight Changes in GitHub Actions Terraform Plan Output](https://blog.jennasrunbooks.com/silence-refreshing-state-highlight-changes-in-github-actions-terraform-plan-output)
   - [Issue #122](https://www.weekly.tf/p/issue-122-migrating-from-terraform-cloud-iam-user-password-expiry-notice-moving-resources-between-st): [AWS Lambda IAM User Password Expiry Notice (SES, Boto3, Terraform)](https://blog.jennasrunbooks.com/aws-lambda-function-iam-user-password-expiry-notice-ses-boto3-terraform)
