@@ -14,7 +14,7 @@ I write technical deep dives, hands-on implementation guides, CLI helper scripts
 | :--- | :--- | :--- |
 | **ConsoleTrack** | Catches out-of-band AWS changes, links them to EKS incidents, and triages with a read-only AI agent over two MCP servers. One evaluated auto-fix behind a validator, dry run, and rollback. | [Demo](https://consoletrack-demo.jennasrunbooks.com) · [Video](https://youtu.be/dhfp_0nMhyo) · [Article](https://blog.jennasrunbooks.com/defending-an-mcp-server-against-prompt-injection-through-cloudtrail) · [Repo](https://github.com/jennasrunbooks/consoletrack) |
 | **FaultTrack** | Classifies microservice faults (CPU, memory, disk, socket, network delay, packet loss) from metrics, with leakage-safe grouped evaluation and a cross-system generalization check. | [Live API](https://faulttrack.jennasrunbooks.com/docs) · [Article](https://blog.jennasrunbooks.com/evaluation-isn-t-one-number-lessons-from-a-microservice-fault-classifier) · [Repo](https://github.com/jennasrunbooks/faulttrack) |
-| **PathTrack** | Predicts a speed test's final throughput from its first 1–3 seconds, and says when the test can stop early. 21% median error after 1 second vs 37% for the speed so far, on public M-Lab data. Served with ONNX Runtime on AWS Lambda. | [Live API](https://pathtrack.jennasrunbooks.com/docs) · [Results](https://pathtrack.jennasrunbooks.com) · [Repo](https://github.com/jennasrunbooks/pathtrack) |
+| **PathTrack** | Predicts a speed test's final throughput from its first 1–3 seconds, and says when the test can stop early. 21% median error after 1 second vs 37% for the speed so far, on public M-Lab data. Served with ONNX Runtime on AWS Lambda. | [Live API](https://pathtrack.jennasrunbooks.com/docs) · [Results](https://pathtrack.jennasrunbooks.com) · [Article](https://blog.jennasrunbooks.com/an-xgboost-model-on-aws-lambda-without-xgboost-onnx-on-arm64) · [Repo](https://github.com/jennasrunbooks/pathtrack) |
 
 **Earlier work**
 
@@ -28,9 +28,9 @@ I write technical deep dives, hands-on implementation guides, CLI helper scripts
 
 ## ✍️ Recent Writing
 
+- [An XGBoost Model on AWS Lambda Without XGBoost: ONNX on arm64](https://blog.jennasrunbooks.com/an-xgboost-model-on-aws-lambda-without-xgboost-onnx-on-arm64)
 - [An SRE reads the MCP spec for trust boundaries, and passes the MCPA](https://blog.jennasrunbooks.com/an-sre-reads-the-mcp-spec-for-trust-boundaries-and-passes-the-mcpa)
 - [MCP tool errors vs protocol errors and what my agent actually sees](https://blog.jennasrunbooks.com/mcp-tool-errors-vs-protocol-errors-and-what-my-agent-actually-sees)
-- [Evaluation Isn't One Number: Lessons from a Microservice Fault Classifier](https://blog.jennasrunbooks.com/evaluation-isn-t-one-number-lessons-from-a-microservice-fault-classifier)
   
 ---
 
